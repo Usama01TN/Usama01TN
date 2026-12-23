@@ -234,6 +234,18 @@
    ]
   },
   {
+   "name": "QBitsMicro",
+   "description": "+50 animated micro-interaction widgets for Qt (PyQt/PySide via ManyQt): springs, drag & flick, swipe, 3D. Native QPainter, inspired by React Bits.",
+   "stars": 1,
+   "fork": false,
+   "language": "Python",
+   "pushedAt": "2026-12-22T12:11:53Z",
+   "languages": {
+    "Python": 2910112
+   },
+   "topics": []
+  },
+  {
    "name": "QRemoteDisplay",
    "description": "A simple RDP connector based on PyFreeRdpNative and ManyQt for python.",
    "stars": 1,
@@ -275,7 +287,7 @@
    "stars": 1,
    "fork": true,
    "language": "Python",
-   "pushedAt": "2026-12-19T17:55:46Z",
+   "pushedAt": "2026-12-22T20:40:18Z",
    "languages": {
     "Python": 1959182,
     "Cython": 159633
@@ -529,7 +541,7 @@
    "stars": 0,
    "fork": false,
    "language": "Python",
-   "pushedAt": "2026-12-21T10:04:40Z",
+   "pushedAt": "2026-12-22T09:50:08Z",
    "languages": {
     "Python": 55275
    },
@@ -2307,8 +2319,12 @@
   },
   {
    "date": "2026-12-22",
-   "count": 3
+   "count": 8
+  },
+  {
+   "date": "2026-12-23",
+   "count": 0
   }
  ],
- "source": "GitHub API 2026-12-22"
+ "source": "GitHub API 2026-12-23"
 }

@@ -26,7 +26,7 @@ const usama = {
   native:    ["Qt C++", "PyQt / PySide"],
   web:       ["TypeScript", "React", "JavaScript", "HTML / CSS"],
   backend:   ["Python", "Node.js"],
-  onGitHub:  { repos: 52, stars: 22, topLanguages: ["JavaScript", "Python", "HTML", "CSS"] },
+  onGitHub:  { repos: 53, stars: 23, topLanguages: ["JavaScript", "Python", "HTML", "CSS"] },
   debugger:  "a rubber duck",            // 100% success rate, 0% salary
   status:    (coffee: boolean) => coffee ? "shipping" : "compiling...",
 } as const;   // onGitHub is refreshed daily by a GitHub Action
